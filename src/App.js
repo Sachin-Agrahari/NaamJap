@@ -4,7 +4,7 @@ import './App.css';
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
+      <div className="App-header">
         <p style={{fontSize:30}} >
           || राधा  राधा ||
         </p>
@@ -12,11 +12,7 @@ function App() {
         <p style={{fontSize:30}} >
           नाम  जप 
         </p>
-        
-      </header>
-      <footer className='App-footer'>
-        <p>Naam</p>
-      </footer>
+      </div>
     </div>
   );
 }

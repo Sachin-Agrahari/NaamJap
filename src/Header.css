@@ -1,0 +1,33 @@
+.mantra-scroll {
+    display: flex;
+    gap: 50px;
+    white-space: nowrap;
+    animation: scrollText 12s linear infinite;
+    font-size: 22px;
+    font-weight: bold;
+    color: #eeebeb;
+    align-items: center;
+}
+.header{
+    background: #dd994b;
+}
+.LordRadahDiv {
+    display: flex;
+    align-items: center;
+}
+
+.LordRadhaLogo {
+    height: 50px;
+    width: 45px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+@keyframes scrollText {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}

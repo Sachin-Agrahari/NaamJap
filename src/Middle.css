@@ -1,0 +1,132 @@
+.App {
+  text-align: center;
+}
+
+.App-middle {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff8f0;
+}
+
+.App-logo {
+  height: 100px;
+  border-radius: 50%;
+  margin: 10px 0;
+}
+
+.radha-text,
+.naam-jap {
+  font-size: 30px;
+  font-weight: bold;
+  color: #b33;
+}
+
+/* Counter Design */
+.counter-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 15px 25px;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.counter-btn {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  background: #ff9800;
+  color: white;
+  transition: 0.3s;
+}
+
+.counter-btn:hover {
+  background: #e68900;
+}
+
+.counter-value {
+  min-width: 60px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Flower container */
+.flower-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Single flower */
+.flower {
+  position: absolute;
+  top: -10%;
+  font-size: 24px;
+  animation: fall linear infinite;
+  opacity: 0.9;
+}
+
+/* Random position & speed */
+.flower:nth-child(odd) {
+  left: 20%;
+  animation-duration: 4s;
+}
+
+.flower:nth-child(even) {
+  left: 60%;
+  animation-duration: 6s;
+}
+
+.flower:nth-child(3n) {
+  left: 40%;
+  animation-duration: 5s;
+}
+
+.flower:nth-child(4n) {
+  left: 80%;
+  animation-duration: 7s;
+}
+
+.resetdv{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  padding: 15px 25px;
+  border-radius: 15px;
+  background: #ff9800;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.reset-btn{
+  height: 50px;
+  width: 50px;
+  border-radius: 20%;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  background: #ff9800;
+  color: white;
+  transition: 0.3s;
+}
+/* Falling animation */
+@keyframes fall {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(120vh);
+  }
+}
